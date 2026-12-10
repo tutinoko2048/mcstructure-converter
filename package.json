@@ -10,20 +10,6 @@
     "prepare": "vp config",
     "start": "node .output/server/index.mjs"
   },
-  "devDependencies": {
-    "@types/react": "catalog:",
-    "@types/react-dom": "catalog:",
-    "typescript": "~7.0.2",
-    "vite": "catalog:",
-    "vite-plus": "catalog:"
-  },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.26.0",
-      "onFail": "download"
-    }
-  },
   "dependencies": {
     "@emotion/cache": "catalog:",
     "@emotion/react": "catalog:",
@@ -42,5 +28,19 @@
     "react-dropzone": "catalog:",
     "tailwindcss": "catalog:",
     "vite": "catalog:"
+  },
+  "devDependencies": {
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "typescript": "~7.0.2",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.28.0",
+      "onFail": "download"
+    }
   }
 }
